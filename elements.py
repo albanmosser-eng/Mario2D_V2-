@@ -1,4 +1,4 @@
-# elements.py : les objets du jeu (Bloc, Piece, Joueur)
+# elements.py : les objets du jeu
 import pygame
 from reglages import *
 
